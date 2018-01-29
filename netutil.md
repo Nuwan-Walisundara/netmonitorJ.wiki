@@ -15,31 +15,22 @@ Global properties
 ***
 
 ICMP protocol-specific properties.
+Describes specific configuration ,used in the ICMP Ping service
+***
+ 
+* icmp.enable it can be enable /desable by specifying the icmp.enable . values are true /false
+> `icmp.enable=true`
+
+* icmp.command can be configured.Default is set specific to Linux
+> `icmp.command=ping -c 5 HOST'
+
+* icmp.delay define scheduled period between two ICMP ping for a given host.Delay define a number of milliseconds.Default is 5S
+> `icmp.delay=5000'
+
 
 ***
-############################################################
-# ICMP protocol  specific properties.
-# Describes specific configuration ,used in the ICMP Ping service
-############################################################
-
-# it can be enable /desable by specifying the icmp.enable  
-# values are true /false
-icmp.enable=true
-
-#icmp command can configured
-#Defalt is set specific to linux
-icmp.command=ping -c 5 HOST
-
-#icmp.delay define shedule period between two icmp ping for a given host
-#Delay define as number of miliseconds
-#Default is 5S
-icmp.delay=5000
-
-
-############################################################
-# TCP/IP protocol  specific properties.
-# Describes specific configuration ,used in the TCP/IP Ping service
-############################################################
+TCP/IP protocol  specific properties. Describes specific configuration ,used in the TCP/IP Ping service
+***
 
 
 #tcpip.enable - tcpip service can enable by setting the property into true 
@@ -57,20 +48,19 @@ tcpip.request.timeout=1000
 
 
 
-############################################################
-# TRACEi Route   specific properties.
-# Describes specific configuration ,used in the trace route 
-############################################################
+***
+TRACE Route specific properties.
+Describes specific configuration, used in the traceroute 
+***
 
-#traceroute.enable - service can enable by setting the property into true
-traceroute.enable=true
+* traceroute.enable - service can enable by setting the property to true
+`traceroute.enable=true`
 
-#tracert.delay - number of miliseconds between two consecotive trace  jobs
-tracert.delay=5000
+* tracert.delay - a number of milliseconds between two consecutive trace  jobs
+`tracert.delay=5000`
 
-#tracert.command - trace route command 
-#Default value set sepecifc to the linux env
-tracert.command=traceroute HOST 
+* tracert.command - trace route command .Default value set sepecifc to the linux env
+`tracert.command=traceroute HOST `
 
 
 
